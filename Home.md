@@ -7,6 +7,6 @@
 ## Experimental dataset
 - [Movielens](./Movielens)
 - [Amazon Dataset](./Amazon-Dataset)
-- Criteo
+- [Criteo Dataset](./Criteo-Dataset)
 
 ## 模型介绍
