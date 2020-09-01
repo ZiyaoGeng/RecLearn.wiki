@@ -2,7 +2,7 @@
   <img src='https://cdn.jsdelivr.net/gh/BlackSpaceGZY/cdn/img/logo.jpg' width='40%'/>
 </div>
 
-> `Recommender System with TF2.0`文档
+> `Recommender System with TF2.0` document
 
 ## Experimental dataset
 - [Movielens](./Movielens)
