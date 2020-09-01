@@ -6,7 +6,7 @@
 
 ## 实验数据集
 - [Movielens](./Movielens)
-- Amazon
+- [Amazon Dataset](./Amazon-Dataset)
 - Criteo
 
 ## 模型介绍
