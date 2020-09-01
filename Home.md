@@ -5,7 +5,7 @@
 > `Recommender System with TF2.0`文档
 
 ## 实验数据集
-- [Movielens](./Movielens.md)
+- [Movielens](./Movielens)
 - Amazon
 - Criteo
 
