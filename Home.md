@@ -26,3 +26,6 @@
 - AFM
 - DeepFM
 - xDeepFM
+
+## Sequence Model
+- DIN
