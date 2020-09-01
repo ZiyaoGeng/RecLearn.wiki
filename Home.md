@@ -12,7 +12,7 @@
 ## Model
 
 ## Traditional Model
-- MF
+- [MF](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#11-matrix-factorization-mf)
 - FM
 - FFM
 
