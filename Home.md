@@ -9,4 +9,20 @@
 - [Amazon Dataset](./Amazon-Dataset)
 - [Criteo Dataset](./Criteo-Dataset)
 
-## 模型介绍
+## Model
+
+## Traditional Model
+- MF
+- FM
+- FFM
+
+## Neural network-based model
+- WDL
+- Deep Crossing
+- PNN
+- DCN
+- NFM
+- NCF
+- AFM
+- DeepFM
+- xDeepFM
