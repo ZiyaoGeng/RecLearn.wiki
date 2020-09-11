@@ -119,6 +119,17 @@
 
 **代码解析：** https://zhuanlan.zhihu.com/p/144153291
 
-**参考原文开源代码地址：** https://github.com/zhougr1993/DeepInterestNetwork
+**参考源代码地址：** https://github.com/zhougr1993/DeepInterestNetwork
 
 **原文笔记：** https://mp.weixin.qq.com/s/uIs_FpeowSEpP5fkVDq1Nw
+
+### 3.2 Self-Attentive Sequential Recommendation (SASRec)
+**模型：**
+
+<div align=center><img src="https://cdn.jsdelivr.net/gh/BlackSpaceGZY/cdn/img/tf_2.png" width="40%;" style="float:center"/></div>
+
+**数据集：** ml-1m数据集，隐式；
+
+**参考原文开源代码地址：** https://github.com/kang205/SASRec
+
+**原文笔记：** https://mp.weixin.qq.com/s/cRQi3FBi9OMdO7imK2Y4Ew
