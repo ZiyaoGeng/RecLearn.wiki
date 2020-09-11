@@ -20,3 +20,4 @@
   - [xDeepFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#29-xdeepfm)
 - Sequence Model
   - [DIN](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#31-deep-interest-network-din)
+  - [SASRec](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#32-self-attentive-sequential-recommendation-sasrec)
