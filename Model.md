@@ -126,7 +126,7 @@
 ### 3.2 Self-Attentive Sequential Recommendation (SASRec)
 **模型：**
 
-<div align=center><img src="https://cdn.jsdelivr.net/gh/BlackSpaceGZY/cdn/img/tf_10.png" width="40%;" style="float:center"/></div>
+<div align=center><img src="https://cdn.jsdelivr.net/gh/BlackSpaceGZY/cdn/img/tf_11.png" width="40%;" style="float:center"/></div>
 
 **数据集：** ml-1m数据集，隐式；
 
