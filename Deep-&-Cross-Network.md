@@ -34,17 +34,17 @@ class DCN(keras.Model):
 
 ### 5. 实验超参数
 - file：Criteo文件；
-- read_part：是否读取部分数据；
-- sample_num：读取部分时，样本数量；
-- test_size：测试集比例；
+- read_part：是否读取部分数据，`True`；
+- sample_num：读取部分时，样本数量，`5000000`；
+- test_size：测试集比例，`0.2`；
 - 
-- embed_dim：Embedding维度；
-- dnn_dropout：Dropout；
-- hidden_unit：DNN的隐藏单元；
+- embed_dim：Embedding维度，`8`；
+- dnn_dropout：Dropout, `0.5`；
+- hidden_unit：DNN的隐藏单元，`[256, 128, 64]`；
 - 
-- learning_rate：学习率；
-- batch_size；
-- epoch；
+- learning_rate：学习率，`0.001`；
+- batch_size：`4096`；
+- epoch：`10`；
 
 ### 6. 实验结果
 采用Criteo数据集中前`500w`条数据，最终测试集的结果为：`AUC：0.787266`
