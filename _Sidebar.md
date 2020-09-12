@@ -10,7 +10,7 @@
   - [FFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#13-field-aware-factorization-machines-ffm)
 - Neural network-based
   - [WDL](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#21-wide--deep-learning-wdl)
-  - [Deep Crossing](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#22-deep-crossing)
+  - [Deep Crossing](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Deep-Crossing)
   - [PNN](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#23-product-based-neural-networks-pnn)
   - [DCN](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Deep-&-Cross-Network)
   - [NFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#25-neural-factorization-machines-nfm)
