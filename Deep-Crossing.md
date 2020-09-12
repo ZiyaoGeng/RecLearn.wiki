@@ -25,8 +25,8 @@ class Deep_Crossing(keras.Model):
         Deep&Crossing
         :param feature_columns: A list. dense_feature_columns + sparse_feature_columns
         :param hidden_units: A list. Neural network hidden units.
-        :param res_dropout: A scalar. Dropout of resnet
-        :param embed_reg: A scalar. The regularizer of embedding
+        :param res_dropout: A scalar. Dropout of resnet.
+        :param embed_reg: A scalar. The regularizer of embedding.
         """
 ```
 
