@@ -3,6 +3,8 @@
 ### 1. 论文
 Deep & Cross Network for Ad Click Predictions  
 
+创新：**Cross Network部分，特征交叉相乘**  
+
 原文笔记：https://mp.weixin.qq.com/s/DkoaMaXhlgQv1NhZHF-7og
 ### 2. 模型结构
 <div align=center><img src="https://cdn.jsdelivr.net/gh/BlackSpaceGZY/cdn/img/tf_4.png" width="25%;" style="float:center"/></div>
