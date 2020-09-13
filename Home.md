@@ -23,7 +23,7 @@
   - [Deep Crossing](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#22-deep-crossing)
   - [PNN](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Product-based-Neural-Networks)
   - [DCN](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Deep-&-Cross-Network)
-  - [NFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#25-neural-factorization-machines-nfm)
+  - [NFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Neural-Factorization-Machines)
   - [NCF](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#26-neural-network-based-collaborative-filtering-ncf)
   - [AFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#27-attentional-factorization-machines-afm)
   - [DeepFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#28-deepfm)
