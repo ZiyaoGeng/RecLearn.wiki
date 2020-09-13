@@ -2,7 +2,7 @@
 ### 1. 论文
 Product-based Neural Networks for User Response Prediction  
 
-创新：**包含一个乘积层（内积或外积），embedding特征之间进行交叉相乘  
+创新：**包含一个乘积层（内积或外积），embedding特征之间进行交叉相乘**  
 
 原文笔记： https://mp.weixin.qq.com/s/GMQd5RTmGPuxbokoHZs3eg
 
