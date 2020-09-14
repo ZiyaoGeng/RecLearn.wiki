@@ -48,4 +48,4 @@ class WideDeep(tf.keras.Model):
 - epoch：`10`；
 
 ### 6. 实验结果
-采用Criteo数据集中前`500w`条数据，最终测试集的结果为：`AUC：0.787266`
+采用Criteo数据集中前`500w`条数据，最终测试集的结果为：`AUC：0.780731`
