@@ -46,6 +46,6 @@ class AFM(keras.Model):
 
 ### 6. 实验结果
 由于AFM过慢，所以采用Criteo数据集中前`10w`条数据，最终测试集的结果为：
-- max：`AUC：0.780731`；
+- max：`AUC：0.736344`；
 - avg：`AUC：0.780731`；
-- att：`AUC：0.780731`；
+- att：`AUC：0.734991`；
