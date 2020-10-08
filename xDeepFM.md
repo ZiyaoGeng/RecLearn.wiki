@@ -8,7 +8,7 @@ xDeepFM: Combining Explicit and Implicit Feature Interactions for Recommender Sy
 原文笔记： https://mp.weixin.qq.com/s/TohOmVpQzNlA3vXv0gpobg
 
 ### 2. 模型结构
-<div align=center><img src="https://cdn.jsdelivr.net/gh/BlackSpaceGZY/cdn/img/tf_10.png" width="50%;" style="float:center"/></div>
+<div align=center><img src="https://cdn.jsdelivr.net/gh/BlackSpaceGZY/cdn/img/tf_12.png" width="50%;" style="float:center"/></div>
 
 ### 3. 实验数据集
 采用Criteo数据集进行测试。数据集的处理见`utils`文件，主要分为：
@@ -21,7 +21,7 @@ xDeepFM: Combining Explicit and Implicit Feature Interactions for Recommender Sy
 ### 4. 模型API
 ```python
 class xDeepFM(keras.Model):
-    def __init__(self, feature_columns, hidden_units=(200, 200), cin_size=(128, 128,), dnn_dropout=0, dnn_activation='relu',
+    def __init__(self, feature_columns, hidden_units, cin_size, dnn_dropout=0, dnn_activation='relu',
                  embed_reg=1e-5, cin_reg=1e-5):
         """
         xDeepFM
