@@ -27,7 +27,7 @@
   - [NCF](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#26-neural-network-based-collaborative-filtering-ncf)
   - [AFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Attentional-Factorization-Machines)
   - [DeepFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/DeepFM)
-  - [xDeepFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#29-xdeepfm)
+  - [xDeepFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/xDeepFM)
 - Sequence Model
   - [DIN](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#31-deep-interest-network-din)
   - [SASRec](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#32-self-attentive-sequential-recommendation-sasrec)
