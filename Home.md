@@ -24,7 +24,7 @@
   - [PNN](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Product-based-Neural-Networks)
   - [DCN](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Deep-&-Cross-Network)
   - [NFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Neural-Factorization-Machines)
-  - [NCF](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Model#26-neural-network-based-collaborative-filtering-ncf)
+  - [NCF](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Neural-network-based-Collaborative-Filtering)
   - [AFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/Attentional-Factorization-Machines)
   - [DeepFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/DeepFM)
   - [xDeepFM](https://github.com/ZiyaoGeng/Recommender-System-with-TF2.0/wiki/xDeepFM)
