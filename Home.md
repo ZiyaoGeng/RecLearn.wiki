@@ -11,6 +11,7 @@
 - [Movielens](./Movielens)
 - [Amazon Dataset](./Amazon-Dataset)
 - [Criteo Dataset](./Criteo-Dataset)
+- [Diginetica Dataset](./Diginetica-Dataset)
 
 ## Model
 
